@@ -14,12 +14,12 @@ authors:
 superuser: false
 
 # Role/position
-role: PhD stuent
+role: 'CS PhD 2026 [Dissertation](https://www.sci.pitt.edu/sites/default/files/assets/Defenses/defense_abstract_cs_elaraby.pdf) → Microsoft'
 
 # Organizations/Affiliations
 organizations:
-  - name: University of Pittsburgh
-    url: ''
+  - name: Microsoft
+    url: 'https://www.microsoft.com/en-us'
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
@@ -34,7 +34,7 @@ education:
   courses:
     - course: PhD in Computer Science
       institution: University of Pittsburgh
-      year: 2021 - 2026 (expected)
+      year: 2021 - 2026
     - course: MS in Computer Science
       institution: Ohio State University
       year: 2021
@@ -76,4 +76,4 @@ email: ''
 user_groups:
   - PhD Student
 ---
-Yang is a PhD student at the Computer Science Department. His research focuses on controllable text generation and leveraging large language models for natural language processing. Previously, he obainted his master's degree in Computer Science from [Ohio State University]([http://www.https://www.osu.edu/](https://www.osu.edu/)). Yang received his bachelor’s degree in Mathematics from [UT Austin](https://www.utexas.edu).
+ earned his PhD in Computer Science from the University of Pittsburgh in 2026. His research focuses on controllable text generation and leveraging large language models for natural language processing. Previously, he obainted his master's degree in Computer Science from [Ohio State University]([http://www.https://www.osu.edu/](https://www.osu.edu/)). Yang received his bachelor’s degree in Mathematics from [UT Austin](https://www.utexas.edu).
