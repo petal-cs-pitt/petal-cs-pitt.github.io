@@ -5,6 +5,6 @@ image:
   focal_point: 'top'
 ---
 
-Zhong Yang successfully defended his dissertation, *Harnessing Discourse Structures in Long Document Summarization Generation and Evaluation*. See the [defense announcement](https://calendar.pitt.edu/event/harnessing-discourse-structures-in-long-document-summarization-generation-and-evaluation-4221).
+Zhong Yang successfully defended his dissertation, *Harnessing Discourse Structures in Long Document Summarization Generation and Evaluation*. See the [defense announcement](https://www.sci.pitt.edu/sites/default/files/assets/Defenses/defense_abstract_cs_yangzhong.pdf).
 
 <!--more-->

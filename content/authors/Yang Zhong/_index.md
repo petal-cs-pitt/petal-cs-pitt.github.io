@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: 'CS PhD 2026 [Dissertation](https://www.sci.pitt.edu/sites/default/files/assets/Defenses/defense_abstract_cs_elaraby.pdf) → Microsoft'
+role: 'CS PhD 2026 [Dissertation](https://www.sci.pitt.edu/sites/default/files/assets/Defenses/defense_abstract_cs_yangzhong.pdf) → Microsoft'
 
 # Organizations/Affiliations
 organizations:
@@ -74,6 +74,6 @@ email: ''
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-  - PhD Student
+  - Alumni
 ---
  earned his PhD in Computer Science from the University of Pittsburgh in 2026. His research focuses on controllable text generation and leveraging large language models for natural language processing. Previously, he obainted his master's degree in Computer Science from [Ohio State University]([http://www.https://www.osu.edu/](https://www.osu.edu/)). Yang received his bachelor’s degree in Mathematics from [UT Austin](https://www.utexas.edu).
