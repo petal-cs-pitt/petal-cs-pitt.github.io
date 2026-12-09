@@ -26,10 +26,10 @@ organizations:
 bio: 
 
 
-interests:
-  - Text Generation
-  - Computational Discourse
-  - Multimodal LLM
+# interests:
+#   - Text Generation
+#   - Computational Discourse
+#   - Multimodal LLM
 
 education:
   courses:
