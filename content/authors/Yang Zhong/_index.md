@@ -17,6 +17,7 @@ superuser: false
 role: 'CS PhD 2026 [Dissertation](https://www.sci.pitt.edu/sites/default/files/assets/Defenses/defense_abstract_cs_yangzhong.pdf) → Microsoft'
 
 # Organizations/Affiliations
+graduation_date: '2026-12-08'
 organizations:
   - name: Microsoft
     url: 'https://www.microsoft.com/en-us'
